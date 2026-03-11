@@ -1,6 +1,8 @@
 # Data Science Internship Repository
 ## Take It Smart (OPC) Pvt Ltd
 
+> **Repository:** https://github.com/rakshitha-kj14/DataScience
+
 ---
 
 ## 📋 Overview
@@ -266,7 +268,8 @@ Take It Smart is a leading data science and technology education platform dedica
 ---
 
 **Last Updated**: March 11, 2026  
-**Repository Status**: ✅ GitHub-Ready
+**Repository Status**: ✅ GitHub-Ready  
+**GitHub URL**: https://github.com/rakshitha-kj14/DataScience
 
 ---
 
